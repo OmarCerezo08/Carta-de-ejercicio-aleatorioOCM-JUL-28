@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Card Generator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Controls Panel -->
+    <div class="controls">
+        <button id="generateBtn">Generar Nueva Carta 🃏</button>
+        <div class="inputs">
+            <label>Ancho (px): <input type="number" id="widthInput" value="250" min="150" max="500"></label>
+            <label>Alto (px): <input type="number" id="heightInput" value="380" min="250" max="700"></label>
+        </div>
+        <p id="timerText">Siguiente carta en: 10s</p>
+    </div>
+
+    <!-- Card Container -->
+    <div id="pokerCard" class="card">
+        <div class="suit top-suit"></div>
+        <div class="number"></div>
+        <div class="suit bottom-suit"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
